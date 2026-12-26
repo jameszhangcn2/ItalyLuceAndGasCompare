@@ -1,0 +1,232 @@
+providers:
+- name: Enel Fix Star Luce
+  fixed_supplier: 13.96
+  fixed_grid: 6.3
+  fixed_month: 20.26
+  price_kwh: 0.171026
+  price_f1: 0.171026
+  price_f2: 0.171026
+  price_f3: 0.171026
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.0
+  contract_months: 0
+  early_terminate_fee: 0.0
+  note: 现有合同｜到期2027‑02‑27｜实付口径
+- name: Enel Fix 2028
+  fixed_supplier: 12.0
+  fixed_grid: 6.3
+  fixed_month: 18.3
+  price_kwh: 0.165
+  price_f1: 0.165
+  price_f2: 0.165
+  price_f3: 0.165
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.0
+  contract_months: 0
+  early_terminate_fee: 0.0
+  note: 新合同 2027‑02‑28 到 2028‑02‑28
+- name: Illumia Energia Senza Pensieri Web (Triorario)
+  fixed_supplier: 14.0
+  fixed_grid: 6.3
+  fixed_month: 20.3
+  price_kwh: 0.225
+  price_f1: 0.225
+  price_f2: 0.245
+  price_f3: 0.211
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 36.0
+  contract_months: 12
+  early_terminate_fee: 0.0
+  note: Illumia｜锁价12个月｜三费率 F1:0.2250 F2:0.2450 F3:0.2110｜供应商固定14€/mese｜SEPA自动扣减3€/月(年‑36€)｜Senza
+    Pensieri自动最优费率，100%绿电｜仅可Switch换供应商开通｜12月后变为PUN+0.025€/kWh浮动价｜无解约罚金｜Offer valid
+    until 11/01/2027
+- name: Octopus Flex Mono (PUN+0.0088)
+  fixed_supplier: 6.0
+  fixed_grid: 6.2
+  fixed_month: 12.2
+  price_kwh: 0.2576
+  price_f1: 0.2576
+  price_f2: 0.2576
+  price_f3: 0.2576
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.0
+  contract_months: 0
+  early_terminate_fee: 0.0
+  note: Octopus Flex Mono｜浮动价PUN+0.0088€/kWh｜参考模拟电价0.2576(PUN‑ott2026)｜供应商固定6€/mese；Octopus承担DispBT，用户不支付DispBT｜无锁价、无合约期限、无解约罚金｜无折扣｜100%绿电｜仅Switch换供应商开通｜年消耗≤10000kWh，功率≤10kW｜Offer
+    valid 01/12/2026‑31/12/2026；每月实际电价跟随GME‑PUN变动
+- name: Lene Special Luce 24 (Monorario)
+  fixed_supplier: 7.0
+  fixed_grid: 6.3
+  fixed_month: 13.3
+  price_kwh: 0.179
+  price_f1: 0.179
+  price_f2: 0.179
+  price_f3: 0.179
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 20.0
+  contract_months: 24
+  early_terminate_fee: 0.0
+  note: Lene(Enel数字品牌)｜锁价24个月｜单费率0.1790€/kWh｜供应商商业固定7€/mese(已包含DispBT)｜总返现40€，分24个月每月1.67€，中途解约剩余奖励作废｜无解约罚金｜仅Switch换供应商开通，强制电子账单｜100%绿电｜限制：月消耗≤1500kWh，年≤10000kWh，功率≤10kW｜Offer
+    valid 22‑12‑2026 ~12‑01‑2027
+- name: Sorgenia Next Energy 24 Single‑Light (Monorario)
+  fixed_supplier: 9.5
+  fixed_grid: 6.3
+  fixed_month: 15.8
+  price_kwh: 0.159
+  price_f1: 0.159
+  price_f2: 0.159
+  price_f3: 0.159
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.0
+  contract_months: 24
+  early_terminate_fee: 0.0
+  note: Sorgenia Next Energy24｜锁价24个月｜单费率0.1590€/kWh｜供应商固定9.50€/mese(含DispBT)｜无开户返现(40€优惠仅PUNtuale系列)｜无解约罚金｜支持RID自动扣款｜线上免费开通｜100%绿电｜价格保护期24个月，到期后供应商可更新报价｜Offer
+    valid 18‑12‑2026
+- name: Edison Web‑Light (Facile.it esclusivo Monorario)
+  fixed_supplier: 9.5
+  fixed_grid: 6.3
+  fixed_month: 15.8
+  price_kwh: 0.213
+  price_f1: 0.213
+  price_f2: 0.213
+  price_f3: 0.213
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 90.0
+  contract_months: 12
+  early_terminate_fee: 0.0
+  note: Edison Web‑Light｜Facile.it渠道专属｜锁价12个月｜单费率0.2130€/kWh｜供应商固定9.50€/mese(含DispBT)｜无解约罚金｜Spend&Recover奖励：基础最高60€+渠道额外最高30€，合计上限90€；奖励需要注册CoCo、电子账单、RID扣款，App输入Promo码；奖励存入钱包需手动选账单抵扣，每月上限30€；中途解约未使用奖励直接作废；程序不自动折算折扣，需要自行评估实际到手奖励｜开通免费，支持RID扣款｜价格保护仅12个月，到期供应商可更新报价｜Offer
+    valid 12‑10‑2026 ~ 13‑01‑2027
+- name: Magis Mia Luce Fix 36 Web (Monorario)
+  fixed_supplier: 10.0
+  fixed_grid: 6.3
+  fixed_month: 16.3
+  price_kwh: 0.1671
+  price_f1: 0.1671
+  price_f2: 0.1671
+  price_f3: 0.1671
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.0
+  contract_months: 36
+  early_terminate_fee: 48.0
+  note: Magis Mia Luce Fix36｜锁价36个月｜基准0.1671€/kWh单费率｜供应商固定10€/mese(含DispBT)｜电量阶梯折扣：13‑24月‑0.0165€/kWh；25‑36月‑0.0220€/kWh；折扣按kWh计算，用电量越高优惠越大，中途解约后续折扣作废｜提前解约最高4€/剩余整月，使用2年最高罚金48€(实际可更低)｜37个月后切换PUN+0.0165€浮动｜100%GO绿电｜仅限Magis新客户｜开通免费，支持RID/Postal
+    Bollettino｜Offer valid adesioni entro 29‑12‑2026｜⚠️工具仅用首年基准价静态估算，真实后期电价更低
+- name: Eni Plenitude Fixed Time 24 RID‑Light (Monorario)
+  fixed_supplier: 12.0
+  fixed_grid: 6.3
+  fixed_month: 18.3
+  price_kwh: 0.1526
+  price_f1: 0.1526
+  price_f2: 0.1526
+  price_f3: 0.1526
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 30.0
+  contract_months: 24
+  early_terminate_fee: 0.0
+  note: Eni Plenitude Fixed Time24｜锁价24个月｜单费率标价0.1526€/kWh｜供应商固定12€/mese(含DispBT)｜RID‑SEPA自动扣款享电价5%折扣，折后0.14497€/kWh；折扣随电量浮动，关闭RID则优惠消失｜无解约罚金｜支持Switch/Voltura/首次开通｜开通免费｜工具按原始标价静态估算，RID优惠需要使用者自行折算｜Offer
+    valid 16‑12‑2026 ~19‑01‑2027
+- name: Fastweb Luce Fix (Monorario)
+  fixed_supplier: 13.0
+  fixed_grid: 6.3
+  fixed_month: 19.3
+  price_kwh: 0.198
+  price_f1: 0.198
+  price_f2: 0.198
+  price_f3: 0.198
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 60.0
+  contract_months: 60
+  early_terminate_fee: 0.0
+  note: Fastweb Luce Fix｜锁价60个月(5年)｜单费率0.1980€/kWh｜供应商固定13€/mese(含DispBT)｜条件折扣：持有Fastweb/Vodafone固网/移动套餐每月减5€(年‑60€)；宽带/移动套餐失效则折扣立刻作废；程序按无折扣原价测算｜无解约罚金｜仅Switch换供应商开通，不支持Voltura/Subentro｜名额上限17500份(Fix+Flat共享)｜100%GO绿电，强制电子账单｜Offer
+    valid 16‑11‑2026 ~ 11‑01‑2027；到期前90天通知新报价，可免费拒绝更换供应商
+- name: A2A Click Luce (Bioraria)
+  fixed_supplier: 8.50
+  fixed_grid: 6.30
+  fixed_month: 14.80
+  price_kwh: 0.1898
+  price_f1: 0.1898
+  price_f2: 0.1827
+  price_f3: 0.1827
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.00
+  contract_months: 12
+  early_terminate_fee: 0.00
+  note: "A2A Click Luce｜锁价12个月｜Bioraria双费率 F1=0.1898€/kWh；F2‑F3=0.1827€/kWh｜供应商年费102€(8.5€/mese)｜100%GO绿电｜仅可线上online签约｜官方样例税前销售部分278.56€；无额外固定优惠；无解约罚金说明"
+- name: Edison Web Luce (Bioraria)
+  fixed_supplier: 9.50
+  fixed_grid: 6.30
+  fixed_month: 15.80
+  price_kwh: 0.2160
+  price_f1: 0.2160
+  price_f2: 0.2120
+  price_f3: 0.2120
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.00
+  contract_months: 12
+  early_terminate_fee: 0.00
+  note: "Edison Web Luce｜锁价12个月｜Bioraria双费率 F1=0.2160€/kWh；F2‑F3=0.2120€/kWh｜供应商年费114€(9.5€/mese)｜100%GSE‑GO绿电｜仅网页web签约｜支持RID银行/邮政、信用卡扣款｜官方样例(877kWh)销售部分税前315.55€；无固定优惠；无解约罚金说明｜Offer valid 03‑12‑2026 ~06‑01‑2027"
+- name: Octopus‑Energy PLACET Fissa (Monorario)
+  fixed_supplier: 16.67
+  fixed_grid: 6.30
+  fixed_month: 22.97
+  price_kwh: 0.3000
+  price_f1: 0.3000
+  price_f2: 0.3000
+  price_f3: 0.3000
+  power_kw: 3.0
+  iva_percent: 10.0
+  accise_kwh: 0.0227
+  system_fee_kwh: 0.044872
+  annual_discount: 0.00
+  contract_months: 0
+  early_terminate_fee: 0.00
+  note: "Octopus‑Energy PLACET Fissa｜PLACET ARERA标准化合约，无固定锁定期，随时免费切换供应商｜Monorario单费率0.3000€/kWh｜供应商年费200€(16.67€/mese)｜条件优惠：同时开启电子账单+RID银行扣款，每年减免‑6€；优惠失效则恢复原价｜全渠道可签约，仅支持RID扣款｜官方样例(877kWh)含税预估675.40€｜Offer valid 01‑02‑2026 ~31‑01‑2027；无解约罚金"
+
+gas_providers:
+- name: Enel Fix Star Gas
+  gas_fixed_supplier: 12.0
+  gas_fixed_grid: 6.3
+  gas_fixed_month: 18.3
+  price_sm3: 0.63375
+  gas_iva: 10.0
+  gas_accise: 0.124
+  gas_sysfee: 0.051
+  gas_annual_discount: 0.0
+  gas_contract_months: 0
+  gas_early_fee: 0.0
+  note: Enel Fix Star Gas｜参考账单数据
