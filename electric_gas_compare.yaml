@@ -169,9 +169,9 @@ providers:
   note: Fastweb Luce Fix｜锁价60个月(5年)｜单费率0.1980€/kWh｜供应商固定13€/mese(含DispBT)｜条件折扣：持有Fastweb/Vodafone固网/移动套餐每月减5€(年‑60€)；宽带/移动套餐失效则折扣立刻作废；程序按无折扣原价测算｜无解约罚金｜仅Switch换供应商开通，不支持Voltura/Subentro｜名额上限17500份(Fix+Flat共享)｜100%GO绿电，强制电子账单｜Offer
     valid 16‑11‑2026 ~ 11‑01‑2027；到期前90天通知新报价，可免费拒绝更换供应商
 - name: A2A Click Luce (Bioraria)
-  fixed_supplier: 8.50
-  fixed_grid: 6.30
-  fixed_month: 14.80
+  fixed_supplier: 8.5
+  fixed_grid: 6.3
+  fixed_month: 14.8
   price_kwh: 0.1898
   price_f1: 0.1898
   price_f2: 0.1827
@@ -180,43 +180,44 @@ providers:
   iva_percent: 10.0
   accise_kwh: 0.0227
   system_fee_kwh: 0.044872
-  annual_discount: 0.00
+  annual_discount: 0.0
   contract_months: 12
-  early_terminate_fee: 0.00
-  note: "A2A Click Luce｜锁价12个月｜Bioraria双费率 F1=0.1898€/kWh；F2‑F3=0.1827€/kWh｜供应商年费102€(8.5€/mese)｜100%GO绿电｜仅可线上online签约｜官方样例税前销售部分278.56€；无额外固定优惠；无解约罚金说明"
+  early_terminate_fee: 0.0
+  note: A2A Click Luce｜锁价12个月｜Bioraria双费率 F1=0.1898€/kWh；F2‑F3=0.1827€/kWh｜供应商年费102€(8.5€/mese)｜100%GO绿电｜仅可线上online签约｜官方样例税前销售部分278.56€；无额外固定优惠；无解约罚金说明
 - name: Edison Web Luce (Bioraria)
-  fixed_supplier: 9.50
-  fixed_grid: 6.30
-  fixed_month: 15.80
-  price_kwh: 0.2160
-  price_f1: 0.2160
-  price_f2: 0.2120
-  price_f3: 0.2120
+  fixed_supplier: 9.5
+  fixed_grid: 6.3
+  fixed_month: 15.8
+  price_kwh: 0.216
+  price_f1: 0.216
+  price_f2: 0.212
+  price_f3: 0.212
   power_kw: 3.0
   iva_percent: 10.0
   accise_kwh: 0.0227
   system_fee_kwh: 0.044872
-  annual_discount: 0.00
+  annual_discount: 0.0
   contract_months: 12
-  early_terminate_fee: 0.00
-  note: "Edison Web Luce｜锁价12个月｜Bioraria双费率 F1=0.2160€/kWh；F2‑F3=0.2120€/kWh｜供应商年费114€(9.5€/mese)｜100%GSE‑GO绿电｜仅网页web签约｜支持RID银行/邮政、信用卡扣款｜官方样例(877kWh)销售部分税前315.55€；无固定优惠；无解约罚金说明｜Offer valid 03‑12‑2026 ~06‑01‑2027"
+  early_terminate_fee: 0.0
+  note: Edison Web Luce｜锁价12个月｜Bioraria双费率 F1=0.2160€/kWh；F2‑F3=0.2120€/kWh｜供应商年费114€(9.5€/mese)｜100%GSE‑GO绿电｜仅网页web签约｜支持RID银行/邮政、信用卡扣款｜官方样例(877kWh)销售部分税前315.55€；无固定优惠；无解约罚金说明｜Offer
+    valid 03‑12‑2026 ~06‑01‑2027
 - name: Octopus‑Energy PLACET Fissa (Monorario)
   fixed_supplier: 16.67
-  fixed_grid: 6.30
+  fixed_grid: 6.3
   fixed_month: 22.97
-  price_kwh: 0.3000
-  price_f1: 0.3000
-  price_f2: 0.3000
-  price_f3: 0.3000
+  price_kwh: 0.3
+  price_f1: 0.3
+  price_f2: 0.3
+  price_f3: 0.3
   power_kw: 3.0
   iva_percent: 10.0
   accise_kwh: 0.0227
   system_fee_kwh: 0.044872
-  annual_discount: 0.00
+  annual_discount: 0.0
   contract_months: 0
-  early_terminate_fee: 0.00
-  note: "Octopus‑Energy PLACET Fissa｜PLACET ARERA标准化合约，无固定锁定期，随时免费切换供应商｜Monorario单费率0.3000€/kWh｜供应商年费200€(16.67€/mese)｜条件优惠：同时开启电子账单+RID银行扣款，每年减免‑6€；优惠失效则恢复原价｜全渠道可签约，仅支持RID扣款｜官方样例(877kWh)含税预估675.40€｜Offer valid 01‑02‑2026 ~31‑01‑2027；无解约罚金"
-
+  early_terminate_fee: 0.0
+  note: Octopus‑Energy PLACET Fissa｜PLACET ARERA标准化合约，无固定锁定期，随时免费切换供应商｜Monorario单费率0.3000€/kWh｜供应商年费200€(16.67€/mese)｜条件优惠：同时开启电子账单+RID银行扣款，每年减免‑6€；优惠失效则恢复原价｜全渠道可签约，仅支持RID扣款｜官方样例(877kWh)含税预估675.40€｜Offer
+    valid 01‑02‑2026 ~31‑01‑2027；无解约罚金
 gas_providers:
 - name: Enel Fix Star Gas
   gas_fixed_supplier: 12.0
@@ -230,3 +231,78 @@ gas_providers:
   gas_contract_months: 0
   gas_early_fee: 0.0
   note: Enel Fix Star Gas｜参考账单数据
+- name: Enel Fix Star Gas (Rinnovo 07‑04‑2027)
+  gas_fixed_supplier: 12.0
+  gas_fixed_grid: 6.3
+  gas_fixed_month: 18.3
+  price_sm3: 0.79
+  gas_iva: 10.0
+  gas_accise: 0.124
+  gas_sysfee: 0.0145
+  gas_annual_discount: 0.0
+  gas_contract_months: 6
+  gas_early_fee: 0.0
+  note: Enel Fix Star Gas｜自动续约新条件，有效期2027‑04‑07 ~ 2027‑10‑06（6个月锁价）｜gas单价0.79€/sm³｜供应商年费144€(12€/mese)｜区域A1
+    Nord‑Ovest(Trofarello TO)｜不操作自动生效；不接受则需在2027‑04‑07前免费解约或更换供应商；无解约罚金｜Codice offerta:000142GPFML01XXResECAn0000119450
+- name: Edison Web Gas (Monorario)
+  gas_fixed_supplier: 9.5
+  gas_fixed_grid: 6.3
+  gas_fixed_month: 15.8
+  price_sm3: 0.835
+  gas_iva: 10.0
+  gas_accise: 0.124
+  gas_sysfee: 0.0145
+  gas_annual_discount: 60.0
+  gas_contract_months: 12
+  gas_early_fee: 0.0
+  note: Edison Web Gas｜锁价12个月｜Monorario单费率 gas单价0.8350€/sm³｜供应商年费114€(9.5€/mese)｜激活费0€，签约后14天可撤销；仅RID扣款｜通用Spend&Recover最高30€：激活‑10€+CoCo注册‑8€+电子账单3个月‑6€+自动扣款3个月‑6€；Facile.it渠道签约额外再得30€(需输入一次性兑换码，仅限新客户，MyEdison
+    APP60天内激活)｜Offer valid 12‑10‑2026 ~13‑01‑2027；无解约罚金说明
+- name: Lene Leggera Gas 24 (Mild Gas 24)
+  gas_fixed_supplier: 7.0
+  gas_fixed_grid: 6.3
+  gas_fixed_month: 13.3
+  price_sm3: 0.799
+  gas_iva: 10.0
+  gas_accise: 0.124
+  gas_sysfee: 0.0145
+  gas_annual_discount: 0.0
+  gas_contract_months: 24
+  gas_early_fee: 0.0
+  note: Lene(Enel旗下) Leggera Gas 24｜价格锁24个月｜单费率0.7990€/sm³｜供应商年费84€(7.00€/mese)｜⚠️仅可用于switch更换供应商，新开通PDR无法签约；优惠：电+燃气双切换，或者已是Lene电力客户，燃气原材料单价享受8%折扣（需手动核算）｜强制电子账单；支持RID银行扣款、邮政汇票；非自动扣款需要缴纳押金(≤500smc/anno:25€；≤5000smc/anno:75€)｜合约本体无期限，价格条件锁定24个月；无解约罚金，14天反悔期｜Offer
+    valid 22‑12‑2026 ~12‑01‑2027｜Codice offerta:043981GSFML26XX0021260000005226A
+- name: Pulsee Gas RELAX Fix 36 mesi
+  gas_fixed_supplier: 9.50
+  gas_fixed_grid: 6.30
+  gas_fixed_month: 15.80
+  price_sm3: 0.6800
+  gas_iva: 10.0
+  gas_accise: 0.1240
+  gas_sysfee: 0.0145
+  gas_annual_discount: 0.00
+  gas_contract_months: 36
+  gas_early_fee: 0.00
+  note: "Pulsee(Axpo集团) RELAX Fix 36｜前36个月价格全部锁定｜单费率0.6800€/sm³｜供应商年费114€(9.50€/mese)｜⚠️第37个月起：gas单价切换为浮动PSBIL月度指数+0.072€/smc，供应商固定费保持不变；支持switch更换供应商、新装开通PDR、表计安装；仅线上办理，无需押金；仅RID扣款；无解约罚金，14天反悔期｜Offer valid 11‑12‑2026 ~07‑01‑2027｜Codice offerta:040505GSFML12XXPULSEEFIX68052612"
+- name: Illumia Energia Lunga Gas Easy
+  gas_fixed_supplier: 12.00
+  gas_fixed_grid: 6.30
+  gas_fixed_month: 18.30
+  price_sm3: 0.6700
+  gas_iva: 10.0
+  gas_accise: 0.1240
+  gas_sysfee: 0.0145
+  gas_annual_discount: 0.00
+  gas_contract_months: 36
+  gas_early_fee: 0.00
+  note: "Illumia｜Energia Lunga Gas Easy｜前36个月全部锁价｜单费率0.6700€/sm³｜供应商年费144€(12.00€/mese)｜优惠：第12个供应月末一次性返现‑20€；未满12个月解约，该优惠作废；⚠️第37个月起：gas单价切换为浮动PSV+0.2000€/smc，供应商固定费保持不变；仅可switch更换供应商，不支持新装开通PDR；仅SEPA‑RID扣款，不使用RID需要缴纳押金；Voltura/Subentro等业务收取分销商成本+23€管理费；无解约罚金，14天反悔期｜Offer valid 12‑12‑2026 ~11‑01‑2027｜Codice offerta:000155GSFML09XXZZZZ05041Z261212G"
+- name: Pulsee Gas RELAX Fix (24 mesi fisso)
+  gas_fixed_supplier: 9.50
+  gas_fixed_grid: 6.30
+  gas_fixed_month: 15.80
+  price_sm3: 0.7370
+  gas_iva: 10.0
+  gas_accise: 0.1240
+  gas_sysfee: 0.0145
+  gas_annual_discount: 0.00
+  gas_contract_months: 24
+  gas_early_fee: 0.00
+  note: "Pulsee(Axpo)｜Gas RELAX Fix｜前24个月全部锁价｜单费率0.7370€/sm³｜供应商年费114€(9.50€/mese)｜⚠️第25个月起gas单价切换为浮动PSBIL+0.072€/smc，供应商固定费保持不变；支持switch更换供应商、新装开通PDR、表计安装；仅RID扣款，无需押金；无解约罚金，14天反悔期｜Offer valid 11‑12‑2026 ~07‑01‑2027｜Codice offerta:040505GSFML12XXPULSEEFIX73702612"
