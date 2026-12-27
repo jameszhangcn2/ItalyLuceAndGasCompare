@@ -24,6 +24,101 @@ try:
 except ImportError:
     HAS_XLSX = False
 
+from PyQt5.QtWidgets import QTableWidget, QFrame, QHeaderView
+from PyQt5.QtCore import Qt
+
+class FrozenFirstColumnOverlayTableWidget(QTableWidget):
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self._frozen_table = QTableWidget(self.viewport())
+        self._frozen_table.setFocusPolicy(Qt.NoFocus)
+        self._frozen_table.horizontalHeader().hide()
+        self._frozen_table.verticalHeader().hide()
+        self._frozen_table.setFrameShape(QFrame.NoFrame)
+        self._frozen_table.setHorizontalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
+        self._frozen_table.setVerticalScrollBarPolicy(Qt.ScrollBarAlwaysOff)
+        self._frozen_table.setEditTriggers(QTableWidget.NoEditTriggers)
+
+        # 垂直滚动同步
+        self.verticalScrollBar().valueChanged.connect(self._frozen_table.verticalScrollBar().setValue)
+        self._frozen_table.verticalScrollBar().valueChanged.connect(self.verticalScrollBar().setValue)
+
+        # 点击冻结列选中行
+        self._frozen_table.mousePressEvent = self._on_frozen_mouse_press
+
+        # 信号绑定
+        self.horizontalScrollBar().valueChanged.connect(self._update_frozen_geo)
+        self.viewport().resizeEvent = self._viewport_resize
+        self.model().rowsInserted.connect(self._update_frozen_data)
+        self.model().rowsRemoved.connect(self._update_frozen_data)
+        self.model().dataChanged.connect(self._update_frozen_data)
+        self.selectionModel().selectionChanged.connect(self._sync_frozen_selection)
+        # 表头拖动列宽变化时刷新
+        self.horizontalHeader().sectionResized.connect(self._on_col_resize)
+
+        # 第一列最小宽度保护
+        self.horizontalHeader().setMinimumSectionSize(220)
+        self.setColumnWidth(0, 300)
+
+        self._frozen_table.show()
+        self._update_frozen_geo()
+        self._update_frozen_data()
+
+    def _on_frozen_mouse_press(self, event):
+        idx = self._frozen_table.indexAt(event.pos())
+        if idx.isValid():
+            self.selectRow(idx.row())
+
+    def _viewport_resize(self, event):
+        QTableWidget.viewportEvent(self, event)
+        self._update_frozen_geo()
+
+    def _on_col_resize(self, section, old, new):
+        if section == 0:
+            self._update_frozen_geo()
+            self._update_frozen_data()
+
+    def _update_frozen_geo(self):
+        col0_width = self.columnWidth(0)
+        rect = self.viewport().rect()
+        self._frozen_table.setGeometry(rect.x(), rect.y(), col0_width, rect.height())
+        # 悬浮内部那一列强制和主表第一列一样宽
+        self._frozen_table.setColumnWidth(0, col0_width)
+
+    def _update_frozen_data(self):
+        row_cnt = self.rowCount()
+        self._frozen_table.setRowCount(row_cnt)
+        self._frozen_table.setColumnCount(1)
+        for r in range(row_cnt):
+            src_item = self.item(r, 0)
+            if src_item:
+                it = QTableWidgetItem(src_item.text())
+                it.setBackground(src_item.background())
+                it.setForeground(src_item.foreground())
+                it.setFont(src_item.font())
+                it.setFlags(Qt.NoItemFlags)
+                self._frozen_table.setItem(r, 0, it)
+        self._frozen_table.verticalScrollBar().setValue(self.verticalScrollBar().value())
+        self._sync_frozen_selection()
+
+    def _sync_frozen_selection(self):
+        self._frozen_table.clearSelection()
+        for idx in self.selectedIndexes():
+            if idx.column() == 0:
+                self._frozen_table.selectRow(idx.row())
+
+    def resizeColumnToContents(self, column):
+        super().resizeColumnToContents(column)
+        if column == 0:
+            self._update_frozen_geo()
+            self._update_frozen_data()
+
+    def setColumnWidth(self, col, width):
+        super().setColumnWidth(col, width)
+        if col == 0:
+            self._update_frozen_geo()
+            self._update_frozen_data()
+
 
 class MainCompareWindow(QMainWindow):
     def __init__(self):
@@ -154,7 +249,7 @@ class MainCompareWindow(QMainWindow):
         btn_layout.addStretch()
         btn_layout.addWidget(self.btn_export_excel)
 
-        self.table = QTableWidget()
+        self.table = FrozenFirstColumnOverlayTableWidget()
         self.headers = [
             "套餐名称\nNome offerta",
             "①供应商固定月租€\nQuota fissa €",
@@ -287,7 +382,7 @@ class MainCompareWindow(QMainWindow):
         btn_g_layout.addStretch()
         btn_g_layout.addWidget(self.btn_gas_export)
 
-        self.table_gas = QTableWidget()
+        self.table_gas = FrozenFirstColumnOverlayTableWidget()
         gas_headers = [
             "套餐名称\nNome offerta",
             "①供应商固定月租€\nQuota fissa fornitore €",
